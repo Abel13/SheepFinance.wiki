@@ -2,11 +2,11 @@ Welcome to the SheepFinance wiki!
 
 # Dashboard
 
-## contas
+## Contas
  Mostra todas as contas do usuário e o valor disponível em cada uma.
 
-## total
+## Total
  Mostra a soma dos valores de cada conta.
 
-## histórico
+## Histórico
  Mostra todas as transações realizadas.
